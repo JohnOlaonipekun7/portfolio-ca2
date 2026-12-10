@@ -165,3 +165,26 @@ document.querySelectorAll('#navbarLinks .nav-link')
         });
 
     });
+
+
+// Filter modules by academic year
+
+const yearSelect = document.getElementById('yearSelect');
+const gradeRows = document.querySelectorAll('#gradesTable tbody tr');
+
+yearSelect.addEventListener('change', function () {
+
+    const selectedYear = yearSelect.value;
+
+    gradeRows.forEach(function (row) {
+
+        const visible = selectedYear === 'all' ||
+                        row.dataset.year === selectedYear;
+
+        row.classList.toggle('d-none', !visible);
+
+    });
+
+    bootstrap.ScrollSpy.getInstance(document.body).refresh();
+
+});
