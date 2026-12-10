@@ -1,0 +1,430 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #212529;
+    position: relative;
+}
+
+.section-pad {
+    padding: 80px 0;
+    scroll-margin-top: 80px;
+    min-height: 400px;
+}
+
+section:nth-child(even) {
+    background-color: #f5f7fa;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.navbar .nav-link.active {
+    color: white;
+    font-weight: bold;
+}
+
+
+/* Hero section */
+
+.home-hero {
+    background-color: #ffffff;
+    padding: 100px 0;
+}
+
+.hero-intro {
+    color: #0d6efd;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.home-hero h2 {
+    color: #526174;
+}
+
+.home-hero .lead {
+    max-width: 600px;
+    line-height: 1.8;
+}
+
+.profile-image {
+    width: 320px;
+    height: 360px;
+    object-fit: cover;
+}
+
+/* About Me section */
+
+#about p {
+    line-height: 1.8;
+}
+
+#about .list-group-item {
+    padding: 12px 0;
+}
+
+/* Education section */
+
+#yearSelect {
+    max-width: 250px;
+}
+
+#gradesTable th,
+#gradesTable td {
+    padding: 14px;
+    vertical-align: middle;
+}
+
+
+/* Projects section */
+
+#projectSearch {
+    max-width: 400px;
+}
+
+#projects .card {
+    border: 1px solid #dee2e6;
+    transition: transform 0.2s ease;
+}
+
+#projects .card:hover {
+    transform: translateY(-4px);
+}
+
+#projects .card-body {
+    padding: 24px;
+}
+
+#projects .card-text {
+    line-height: 1.7;
+}
+
+#projects .badge {
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+
+/* Work Experience section */
+
+#experience li {
+    line-height: 1.8;
+    margin-bottom: 5px;
+}
+
+/* Technical Skills section */
+
+.skill-badge {
+    font-size: 0.9rem;
+    font-weight: normal;
+    padding: 10px 14px;
+}
+
+#skills h3 {
+    margin-bottom: 20px;
+}
+
+/* Achievements section */
+
+#achievementAccordion {
+    max-width: 1000px;
+}
+
+#achievementAccordion .accordion-button {
+    font-weight: bold;
+    padding: 20px;
+}
+
+#achievementAccordion .accordion-body {
+    line-height: 1.8;
+}
+
+
+/* Contact section */
+
+#contact .list-group-item {
+    padding: 18px;
+}
+
+#contact .form-label {
+    font-weight: 500;
+}
+
+#contact textarea {
+    resize: vertical;
+}
+
+/* Hobbies and Interests */
+
+#interests .card-text,
+#interests p {
+    line-height: 1.7;
+}
+
+/* Footer */
+
+footer {
+    font-size: 0.95rem;
+}
+
+
+/* Final website design */
+
+/* General styling */
+
+body {
+    color: #334155;
+    line-height: 1.7;
+}
+
+.section-pad {
+    padding: 80px 0;
+    min-height: auto;
+    scroll-margin-top: 85px;
+}
+
+main h2 {
+    color: #0f172a;
+}
+
+#about,
+#projects,
+#skills,
+#contact {
+    background-color: #f1f5f9;
+}
+
+#education,
+#experience,
+#achievements,
+#interests {
+    background-color: #ffffff;
+}
+
+/* Section headings */
+
+.section-pad .container > h2 {
+    margin-bottom: 30px;
+}
+
+.section-pad .container > h2::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 4px;
+    background-color: #2563eb;
+    margin-top: 12px;
+    border-radius: 2px;
+}
+
+/* Navigation and footer */
+
+.navbar,
+footer {
+    background-color: #0f172a !important;
+}
+
+.navbar .nav-link {
+    color: #cbd5e1;
+    font-size: 0.95rem;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #ffffff;
+}
+
+/* Hero section */
+
+.home-hero {
+    background: linear-gradient(135deg, #0f172a, #1e3a5f);
+    color: #ffffff;
+    padding: 100px 0;
+}
+
+.home-hero h1 {
+    color: #ffffff;
+}
+
+.home-hero h2 {
+    color: #cbd5e1;
+}
+
+.hero-intro {
+    color: #93c5fd;
+}
+
+.home-hero .lead {
+    color: #e2e8f0;
+}
+
+.home-hero .btn-outline-dark {
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+.home-hero .btn-outline-dark:hover {
+    background-color: #ffffff;
+    color: #0f172a;
+}
+
+.profile-image {
+    border: 5px solid #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Cards */
+
+.card {
+    border-radius: 14px;
+    border-color: #e2e8f0;
+}
+
+.card h3 {
+    color: #0f172a;
+}
+
+.card-body {
+    line-height: 1.7;
+}
+
+/* Buttons */
+
+.btn {
+    border-radius: 8px;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+/* Skill badges */
+
+.skill-badge {
+    background-color: #dbeafe !important;
+    color: #1e40af !important;
+}
+
+/* Responsive styling */
+
+@media (max-width: 767px) {
+
+    .section-pad {
+        padding: 50px 0;
+    }
+
+    .home-hero {
+        padding: 60px 0;
+        text-align: center;
+    }
+
+    .home-hero .d-flex {
+        justify-content: center;
+    }
+
+    .profile-image {
+        width: 240px;
+        height: 280px;
+    }
+
+    .home-hero h1 {
+        font-size: 2.2rem;
+    }
+}
+
+/* Accessibility */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    #projects .card {
+        transition: none;
+    }
+
+    #projects .card:hover {
+        transform: none;
+    }
+}
+
+
+/* Project images */
+
+#projects .card {
+    overflow: hidden;
+}
+
+.project-image {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background-color: #e2e8f0;
+    padding: 10px;
+}
+
+/* Project covers without screenshots */
+
+.project-cover {
+    height: 220px;
+    background: linear-gradient(135deg, #0f172a, #1e3a5f);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.project-cover span {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.project-cover p {
+    color: #cbd5e1;
+    margin: 0;
+}
+
+/* Project image preview */
+
+.project-image {
+    cursor: zoom-in;
+}
+
+#modalProjectImage {
+    max-height: 75vh;
+    object-fit: contain;
+}
+
+/* Accessible project image buttons */
+
+.project-image-button {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+.project-image-button:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: -4px;
+}
