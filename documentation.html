@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Portfolio Documentation</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link href="css/style.css" rel="stylesheet">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+
+    <header class="bg-dark text-white py-4">
+        <div class="container">
+            <h1>Portfolio Documentation</h1>
+            <p class="mb-0">John Olaonipekun | Data Visualisation CA2</p>
+        </div>
+    </header>
+
+    <main class="container py-5">
+
+        <!-- Website Overview -->
+        <section class="mb-5">
+
+            <h2>Website Overview</h2>
+
+            <p>
+                This website is a single-page personal portfolio designed
+                to present my education, academic projects, work experience,
+                technical skills, achievements and interests.
+            </p>
+
+            <p>
+                The website was developed using HTML, CSS, JavaScript
+                and Bootstrap 5.3.8. The layout was created from scratch
+                using individual Bootstrap components without a
+                pre-designed website template.
+            </p>
+
+            <a href="index.html" class="btn btn-primary">
+                View Portfolio
+            </a>
+
+        </section>
+
+        <!-- Bootstrap Components -->
+        <section class="mb-5">
+
+            <h2>Bootstrap Components</h2>
+
+            <div class="table-responsive">
+
+                <table class="table table-bordered table-striped">
+
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">Component</th>
+                            <th scope="col">Purpose</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Navbar</td>
+                            <td>Navigation between portfolio sections.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Scrollspy</td>
+                            <td>Highlights the current navigation section.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Grid System</td>
+                            <td>Creates responsive layouts for different screen sizes.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cards</td>
+                            <td>Displays projects, experience, skills and interests.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Badges</td>
+                            <td>Identifies technologies, project categories and academic years.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Buttons</td>
+                            <td>Provides navigation and interactive controls.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Modal</td>
+                            <td>Displays contact details and enlarged project images.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Accordion</td>
+                            <td>Displays achievement details without overcrowding the page.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Table</td>
+                            <td>Organises academic module information.</td>
+                        </tr>
+
+                        <tr>
+                            <td>List Group</td>
+                            <td>Organises personal and contact information.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Form Controls</td>
+                            <td>Provides structured contact form inputs and selection controls.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Alerts</td>
+                            <td>Displays contact form confirmation messages.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Collapse</td>
+                            <td>Provides expandable navigation on smaller screens.</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- JavaScript Features -->
+        <section class="mb-5">
+
+            <h2>Custom JavaScript Features</h2>
+
+            <h3 class="h5 mt-4">Project Filtering and Search</h3>
+
+            <p>
+                Visitors filter projects by category or search using
+                project names and technologies. JavaScript uses data
+                attributes to determine which project cards should
+                remain visible.
+            </p>
+
+            <p>
+                The result count updates automatically and displays
+                a message when no matching projects are found.
+            </p>
+
+            <h3 class="h5 mt-4">Contact Form Validation</h3>
+
+            <p>
+                JavaScript validates the contact form before accepting
+                the submitted information. Invalid fields display
+                feedback and the first invalid field receives focus.
+            </p>
+
+            <p>
+                Successful validation displays a personalised
+                confirmation message and resets the form.
+                The form is a front-end demonstration and does
+                not send emails.
+            </p>
+
+            <h3 class="h5 mt-4">Dynamic Project Image Preview</h3>
+
+            <p>
+                Selecting a project screenshot opens an enlarged
+                version inside a reusable Bootstrap modal.
+                Custom JavaScript updates the image source,
+                alternative text and modal title based on the
+                selected project.
+            </p>
+
+            <h3 class="h5 mt-4">Mobile Navigation</h3>
+
+            <p>
+                Custom JavaScript closes the expanded mobile navigation
+                menu after a visitor selects a navigation link.
+                This improves usability on smaller screens.
+            </p>
+
+        </section>
+
+        <!-- UX Design -->
+        <section class="mb-5">
+
+            <h2>UX Design Principles</h2>
+
+            <ul>
+                <li class="mb-2">
+                    Consistency through repeated colours, typography
+                    and component styling.
+                </li>
+
+                <li class="mb-2">
+                    Visual hierarchy through headings, spacing
+                    and section organisation.
+                </li>
+
+                <li class="mb-2">
+                    Responsive design using the Bootstrap grid system.
+                </li>
+
+                <li class="mb-2">
+                    Progressive disclosure through modals and accordions.
+                </li>
+
+                <li class="mb-2">
+                    User feedback through validation messages
+                    and project result counts.
+                </li>
+
+                <li class="mb-2">
+                    Accessibility through descriptive image alternative
+                    text, keyboard controls and visible focus indicators.
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- Testing -->
+        <section class="mb-5">
+
+            <h2>Testing</h2>
+
+            <p>
+                The website was developed and tested using Visual Studio
+                Code, Live Server and browser Developer Tools.
+            </p>
+
+            <p>Responsive testing included the following screen widths:</p>
+
+            <ul>
+                <li>Mobile: 390px</li>
+                <li>Tablet: 768px</li>
+                <li>Desktop: 1440px</li>
+            </ul>
+
+            <p>
+                Testing also covered navigation, project filtering,
+                search, modal behaviour, form validation and
+                keyboard accessibility.
+            </p>
+
+        </section>
+
+        <!-- Hosting -->
+        <section class="mb-5">
+
+            <h2>Hosted Website</h2>
+
+            <p>Hosting platform: GitHub Pages</p>
+
+            <p>
+                Website URL: To be added after deployment.
+            </p>
+
+        </section>
+
+        <!-- References -->
+        <section class="mb-5">
+
+            <h2>References</h2>
+
+            <ul>
+                <li>
+                    <a href="https://getbootstrap.com/docs/5.3/">
+                        Bootstrap 5.3 Documentation
+                    </a>
+                </li>
+
+                <li>
+                    Technological University Dublin,
+                    Data Visualisation UX Lab 1.
+                </li>
+
+                <li>
+                    Technological University Dublin,
+                    Data Visualisation UX Lab 2.
+                </li>
+
+                <li>
+                    Technological University Dublin,
+                    Data Visualisation UX Lab 3.
+                </li>
+
+                <li>
+                    Technological University Dublin,
+                    Data Visualisation UX Lab 4.
+                </li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p class="mb-0">
+            &copy; 2026 John Olaonipekun
+        </p>
+    </footer>
+
+</body>
+</html>
